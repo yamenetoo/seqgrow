@@ -72,7 +72,7 @@ paper/                        # LaTeX source of the accompanying manuscript
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/<your-username>/seqgrow.git
+git clone https://github.com/yamenetoo/seqgrow.git
 cd seqgrow
 pip install -r requirements.txt
 ```
