@@ -48,25 +48,21 @@ While naive fixed-threshold testing's FDR grows essentially unboundedly with str
 
 ## 📂 Repository Structure
 
-```text
-seqgrow/                      # Core package (no I/O side effects)
+```text                     # Core package (no I/O side effects)
   core.py                     # ReLU, honest p-value test, LORD, grow()
   data.py                     # Synthetic data generator + real diabetes dataset loader
   metrics.py                  # Power / FDR evaluation against ground truth
-
-scripts/
+ 
   run_simulations.py          # Simulations 1-2 (p-value calibration, K_true sensitivity)
   run_experiments.py          # Experiments A-G (stream-length sweep, calibration,
                               #   effect-size sweep, adversarial leakage, order
                               #   sensitivity, Bonferroni comparison)
   run_real_data_case_study.py # Real-data case study (diabetes dataset, nested CV)
   reproduce_all.py            # Runs everything above, in order
-
-tests/
+ 
   test_core.py                # Sanity tests for the core package
 
-results/                      # Output CSVs and PNGs land here (git-ignored by default)
-paper/                        # LaTeX source of the accompanying manuscript
+results/                      # Output CSVs and PNGs land here (git-ignored by default) 
 ```
 
 ## 🛠️ Installation
