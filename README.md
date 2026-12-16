@@ -143,3 +143,11 @@ University of Tabriz, 2026.
 ## 📄 License
 
 This project is licensed under the MIT License — see the `LICENSE` file for details.
+
+## Compare statistical approaches to network growth
+
+- [sup-score-growth](https://github.com/yamenetoo/sup-score-growth) — Sup-score tests calibrated by multiplier bootstrap.
+- [fst-architecture-selection](https://github.com/yamenetoo/fst-architecture-selection) — Fixed-sequence tests with family-wise error control.
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Analysis and pruning of trained networks.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.
