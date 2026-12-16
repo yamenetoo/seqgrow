@@ -75,6 +75,8 @@ pip install -r requirements.txt
 
 ## 🚀 Quick Start
 
+Run the following example from the parent directory of the cloned `seqgrow` folder (or place that parent directory on your Python import path). The repository root is the Python package; no packaging configuration is currently included.
+
 You can use the package directly in your own Python scripts:
 
 ```python
@@ -100,7 +102,7 @@ print(metrics)
 To reproduce all simulations, experiments, and the real-data case study from the paper:
 
 ```bash
-python scripts/reproduce_all.py
+python reproduce_all.py
 ```
 
 This runs, in order: the two Monte Carlo simulations validating the theoretical properties, the seven scenario-driven experiments, and the real-data case study (diabetes progression). Results (CSVs + figures) are written to the `results/` directory. *Note: this takes a few minutes on a standard laptop CPU.*
@@ -108,15 +110,15 @@ This runs, in order: the two Monte Carlo simulations validating the theoretical 
 To run specific components individually:
 
 ```bash
-python scripts/run_simulations.py
-python scripts/run_experiments.py
-python scripts/run_real_data_case_study.py
+python run_simulations.py
+python run_experiments.py
+python run_real_data_case_study.py
 ```
 
 To run the package sanity tests:
 
 ```bash
-pytest tests/
+python -m pytest test_core.py
 ```
 
 ---
